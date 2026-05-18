@@ -1,0 +1,10 @@
+{
+    "settings": [
+        {
+            "provider": "desec",
+            "domain": "yourname.dedyn.io",
+            "token": "your_token",
+            "ip_version": "ipv4"
+        }
+    ]
+}

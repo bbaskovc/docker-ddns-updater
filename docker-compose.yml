@@ -1,0 +1,13 @@
+services:
+  ddns-updater:
+    image: qmcgaw/ddns-updater:latest
+    container_name: ddns-updater
+    restart: unless-stopped
+    # Using Caddy to access VS Code, so we don't need to expose the ports directly.
+    #ports:
+    #  - "8000:8000"
+    volumes:
+      - ./data:/updater/data
+    environment:
+      - TZ=Europe/Ljubljana
+      - PERIOD=5m
